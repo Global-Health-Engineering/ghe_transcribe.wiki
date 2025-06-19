@@ -1,5 +1,3 @@
-# Related Projects
-
 Explore these related projects and libraries for more advanced functionalities or alternative approaches.
 
 ## Transcription Libraries
